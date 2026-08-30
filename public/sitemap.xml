@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://sony-wh-ch720n.vercel.app/</loc>
+    <lastmod>2026-08-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://sony-wh-ch720n.vercel.app/frames/ezgif-frame-001.jpg</image:loc>
+      <image:title>Sony WH-CH720N Wireless Noise Canceling Headphones</image:title>
+      <image:caption>Lightweight wireless headphones with Dual Noise Sensor technology and 35-hour battery</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sony-wh-ch720n.vercel.app/frames/ezgif-frame-120.jpg</image:loc>
+      <image:title>Sony WH-CH720N Precision Driver and V1 Processor Architecture</image:title>
+      <image:caption>Internal exploded engineering view of the Sony WH-CH720N</image:caption>
+    </image:image>
+  </url>
+</urlset>

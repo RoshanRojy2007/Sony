@@ -1,0 +1,16 @@
+{
+  "name": "Sony WH-CH720N Wireless Noise Canceling Headphones",
+  "short_name": "Sony WH-CH720N",
+  "description": "Experience silence redefined with the lightweight Sony WH-CH720N wireless noise canceling headphones.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070707",
+  "theme_color": "#070707",
+  "icons": [
+    {
+      "src": "/frames/ezgif-frame-001.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

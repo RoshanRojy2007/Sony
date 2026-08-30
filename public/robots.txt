@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sony-wh-ch720n.vercel.app/sitemap.xml
