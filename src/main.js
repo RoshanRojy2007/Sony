@@ -5,6 +5,7 @@
 
 import './styles/index.css';
 
+import { inject } from '@vercel/analytics';
 import Lenis from 'lenis';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -21,6 +22,9 @@ import { initColorShowcase } from './modules/colorShowcase.js';
 import { initGrain } from './modules/grain.js';
 import { initModals } from './modules/modals.js';
 import { initFAQ } from './modules/faq.js';
+
+// Initialize Vercel Web Analytics
+inject();
 
 gsap.registerPlugin(ScrollTrigger);
 
