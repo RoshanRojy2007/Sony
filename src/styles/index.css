@@ -1802,6 +1802,11 @@ button {
     font-size: 0.62rem;
   }
 
+  /* Hide scroll indicator on mobile so it doesn't collide with the specs pill */
+  .scroll-indicator {
+    display: none !important;
+  }
+
   /* Overlays Mobile */
   .invitation-text {
     font-size: clamp(1.8rem, 7vw, 3.2rem);
